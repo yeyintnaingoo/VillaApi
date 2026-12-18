@@ -1,0 +1,11 @@
+@VillaApi_HostAddress = http://localhost:5041
+
+GET {{VillaApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{VillaApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
